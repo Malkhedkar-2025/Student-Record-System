@@ -1,0 +1,3 @@
+@echo off
+echo Starting Spring Boot Backend...
+java -cp "target\classes;%JAVA_HOME%\lib\*" com.example.todoapp.TodoAppApplication
