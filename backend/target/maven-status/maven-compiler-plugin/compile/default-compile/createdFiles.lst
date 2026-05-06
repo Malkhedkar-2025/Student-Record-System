@@ -1,0 +1,5 @@
+com\student\config\WebConfig.class
+com\student\controller\StudentController.class
+com\student\repository\StudentRepository.class
+com\student\StudentApplication.class
+com\student\model\Student.class
